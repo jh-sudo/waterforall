@@ -1,0 +1,28 @@
+[project]
+name = "waterforall-backend"
+version = "0.1.0"
+description = "WaterForAll Backend API"
+requires-python = ">=3.12"
+dependencies = [
+    "boto3",
+    "exa-py",
+    "fastapi",
+    "langchain",
+    "langchain-openai",
+    "langchain-postgres>=0.0.17",
+    "langgraph",
+    "opencv-python-headless>=4.13.0.92",
+    "pgvector",
+    "psycopg2-binary",
+    "pydantic",
+    "pydantic-settings",
+    "python-dotenv",
+    "python-multipart>=0.0.32",
+    "sqlalchemy",
+    "uvicorn",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]

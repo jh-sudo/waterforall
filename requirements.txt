@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-openai
+exa-py
+pydantic
+pydantic-settings
+boto3
+psycopg2-binary
+sqlalchemy
+pgvector
+python-dotenv
